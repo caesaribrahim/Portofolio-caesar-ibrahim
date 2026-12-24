@@ -127,6 +127,9 @@ section,header,.marquee,.strip{position:relative;z-index:1}
   font-family:'Space Grotesk',sans-serif;font-size:.95rem;display:grid;place-items:center;transform:rotate(-8deg);
 }
 
+a.disk{text-decoration:none;cursor:pointer}
+a.disk:hover,a.disk:focus-visible{animation-play-state:paused;filter:brightness(1.15)}
+
 /* ===== ABOUT ===== */
 .about{padding:60px 7% 40px;display:grid;grid-template-columns:260px 1fr;gap:50px;align-items:start}
 .photo-wrap{perspective:800px}
@@ -409,6 +412,7 @@ a:focus-visible{outline:2px solid var(--teal-light);outline-offset:3px}
     <div class="cta reveal" style="--d:.4s">
       <a class="btn" href="#projects">Lihat Project</a>
       <a class="btn ghost" href="#contact">Hubungi Saya</a>
+      <a class="btn ghost" href="CV-Caesar-Ibrahim.pdf" download="CV-Caesar-Ibrahim.pdf">Download CV</a>
     </div>
   </header>
 
@@ -422,7 +426,7 @@ a:focus-visible{outline:2px solid var(--teal-light);outline-offset:3px}
 
   <!-- ABOUT -->
   <div class="strip" id="about">
-    <div class="disk" aria-hidden="true"><span>RESUME<br><small>2026</small></span></div>
+    <a class="disk" href="CV-Caesar-Ibrahim.pdf" download="CV-Caesar-Ibrahim.pdf" aria-label="Download CV (PDF)" title="Download CV"><span>RESUME<br><small>2026</small></span></a>
     <h2 class="reveal from-right">about me</h2>
   </div>
 
